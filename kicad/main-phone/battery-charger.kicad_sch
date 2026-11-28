@@ -6685,7 +6685,7 @@
 	)
 	(rectangle
 		(start 20.32 20.32)
-		(end 177.8 62.23)
+		(end 172.72 62.23)
 		(stroke
 			(width 0)
 			(type solid)
@@ -6694,6 +6694,18 @@
 			(type none)
 		)
 		(uuid "25e9b405-18b6-44a0-906b-2469a0c624db")
+	)
+	(rectangle
+		(start 182.88 20.32)
+		(end 257.81 71.12)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "3de22159-147b-4238-945e-8320c5472046")
 	)
 	(text "MAIN BATTERY CONNECTOR"
 		(exclude_from_sim no)
@@ -6740,6 +6752,17 @@
 		)
 		(uuid "585b68ce-1400-4532-8180-3cb62ee7dee0")
 	)
+	(text "BATTERY CHARGE CURRENT HIGH/LOW"
+		(exclude_from_sim no)
+		(at 188.214 64.262 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "608a6856-97d9-4eac-bd04-51d983eddf71")
+	)
 	(text "configured as 4S"
 		(exclude_from_sim no)
 		(at 144.78 139.7 0)
@@ -6752,7 +6775,7 @@
 	)
 	(text "DC-IN-20V: from the dock contacts (no barrel jack since 2026-11-16). With the battery disconnected (Q14 off) VBAT-14V4 = DC-IN-20V - 0.4 V,\nso the SLM6900 (95% max duty) needs >= ~18.5 V to finish a 4S charge. Keep DC-IN-20V <= 22 V (D41, Q13 Vgs)."
 		(exclude_from_sim no)
-		(at 28.194 26.67 0)
+		(at 22.352 26.67 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6997,7 +7020,7 @@
 		(uuid "98f5dc80-7e95-4a7d-8fe3-7b23ced58ae0")
 	)
 	(junction
-		(at 100.33 34.29)
+		(at 85.09 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9a6cfefd-25af-47d1-b79a-9e0a9217b5fe")
@@ -7009,7 +7032,7 @@
 		(uuid "9cae9435-e546-4486-9929-de30c69cdfb3")
 	)
 	(junction
-		(at 144.78 44.45)
+		(at 129.54 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9e7152a9-0f49-4b1a-a141-c295c338d2ad")
@@ -7039,7 +7062,7 @@
 		(uuid "ad1cd685-f83e-4995-a5d1-1527072c8a43")
 	)
 	(junction
-		(at 100.33 44.45)
+		(at 85.09 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ae6b2b4d-f2ad-40d5-916d-cea066d3c4c7")
@@ -7061,12 +7084,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b8115b00-482d-45a6-b263-3d362127550e")
-	)
-	(junction
-		(at 68.58 40.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bd323c5c-89e9-41d8-b693-0fd1d64ae339")
 	)
 	(junction
 		(at 147.32 93.98)
@@ -7129,7 +7146,7 @@
 		(uuid "deec15ce-9f8a-4506-b132-6b6570336084")
 	)
 	(junction
-		(at 105.41 44.45)
+		(at 90.17 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ea073afa-9ff6-453e-ae17-22d642e6ed04")
@@ -7158,6 +7175,12 @@
 		(color 0 0 0 0)
 		(uuid "fb7ae5b7-eea4-4688-8fdf-3ae869af646e")
 	)
+	(junction
+		(at 68.58 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fffb619b-8daf-4be2-bd14-6be2d20f2d9b")
+	)
 	(wire
 		(pts
 			(xy 200.66 93.98) (xy 201.93 93.98)
@@ -7180,7 +7203,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 38.1) (xy 151.13 39.37)
+			(xy 135.89 38.1) (xy 135.89 39.37)
 		)
 		(stroke
 			(width 0)
@@ -7280,7 +7303,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 34.29) (xy 78.74 34.29)
+			(xy 85.09 34.29) (xy 76.2 34.29)
 		)
 		(stroke
 			(width 0)
@@ -7400,7 +7423,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 44.45) (xy 139.7 44.45)
+			(xy 129.54 44.45) (xy 124.46 44.45)
 		)
 		(stroke
 			(width 0)
@@ -7480,7 +7503,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 49.53) (xy 151.13 54.61)
+			(xy 135.89 49.53) (xy 135.89 54.61)
 		)
 		(stroke
 			(width 0)
@@ -7630,7 +7653,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 44.45) (xy 146.05 44.45)
+			(xy 129.54 44.45) (xy 130.81 44.45)
 		)
 		(stroke
 			(width 0)
@@ -7790,7 +7813,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 40.64) (xy 68.58 40.64)
+			(xy 76.2 40.64) (xy 68.58 40.64)
 		)
 		(stroke
 			(width 0)
@@ -7910,7 +7933,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 38.1) (xy 151.13 38.1)
+			(xy 138.43 38.1) (xy 135.89 38.1)
 		)
 		(stroke
 			(width 0)
@@ -8030,7 +8053,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 34.29) (xy 144.78 34.29)
+			(xy 85.09 34.29) (xy 129.54 34.29)
 		)
 		(stroke
 			(width 0)
@@ -8140,7 +8163,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 44.45) (xy 105.41 44.45)
+			(xy 85.09 44.45) (xy 90.17 44.45)
 		)
 		(stroke
 			(width 0)
@@ -8370,7 +8393,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 34.29) (xy 78.74 40.64)
+			(xy 76.2 34.29) (xy 76.2 40.64)
 		)
 		(stroke
 			(width 0)
@@ -8480,7 +8503,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 44.45) (xy 113.03 44.45)
+			(xy 90.17 44.45) (xy 97.79 44.45)
 		)
 		(stroke
 			(width 0)
@@ -8569,7 +8592,7 @@
 		(uuid "fb79c155-4d74-467b-8210-75df33017796")
 	)
 	(label "DOCKED"
-		(at 139.7 44.45 180)
+		(at 124.46 44.45 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8631,7 +8654,7 @@
 	)
 	(hierarchical_label "DC_IN_SENSE"
 		(shape output)
-		(at 113.03 44.45 0)
+		(at 97.79 44.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8675,7 +8698,7 @@
 	)
 	(hierarchical_label "PWR-SW-G"
 		(shape bidirectional)
-		(at 153.67 38.1 0)
+		(at 138.43 38.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8821,7 +8844,7 @@
 	)
 	(symbol
 		(lib_id "JLCImport:0603WAF1003T5E")
-		(at 100.33 49.53 90)
+		(at 85.09 49.53 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -8832,7 +8855,7 @@
 		(dnp no)
 		(uuid "01132f0e-e802-491e-800b-3e945c9a0f32")
 		(property "Reference" "R200"
-			(at 97.79 48.2599 90)
+			(at 82.55 48.2599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8843,7 +8866,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 97.79 50.7999 90)
+			(at 82.55 50.7999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8854,7 +8877,7 @@
 			)
 		)
 		(property "Footprint" "JLCImport:R0603"
-			(at 107.95 49.53 0)
+			(at 92.71 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8865,7 +8888,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_100KR-1003-1_C25803.html"
-			(at 110.49 49.53 0)
+			(at 95.25 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8876,7 +8899,7 @@
 			)
 		)
 		(property "Description" "-55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount"
-			(at 100.33 49.53 0)
+			(at 85.09 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8887,7 +8910,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(厚声)"
-			(at 113.03 49.53 0)
+			(at 97.79 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8898,7 +8921,7 @@
 			)
 		)
 		(property "MPN" "0603WAF1003T5E"
-			(at 115.57 49.53 0)
+			(at 100.33 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8909,7 +8932,7 @@
 			)
 		)
 		(property "LCSC" "C25803"
-			(at 118.11 49.53 0)
+			(at 102.87 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9709,7 +9732,7 @@
 	)
 	(symbol
 		(lib_id "JLCImport:AO3400")
-		(at 151.13 44.45 0)
+		(at 135.89 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9719,7 +9742,7 @@
 		(dnp no)
 		(uuid "13e0b886-6549-4a5a-bc36-a09fbbd9f122")
 		(property "Reference" "Q31"
-			(at 154.686 43.18 0)
+			(at 139.446 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9730,7 +9753,7 @@
 			)
 		)
 		(property "Value" "AO3400"
-			(at 154.686 45.72 0)
+			(at 139.446 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9741,7 +9764,7 @@
 			)
 		)
 		(property "Footprint" "JLCImport:AO3400"
-			(at 151.13 44.45 0)
+			(at 135.89 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9752,7 +9775,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.13 44.45 0)
+			(at 135.89 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9763,7 +9786,7 @@
 			)
 		)
 		(property "Description" "Rail-hold: DC_IN present pulls the Q13 gate low, MCU rail on"
-			(at 151.13 44.45 0)
+			(at 135.89 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9774,7 +9797,7 @@
 			)
 		)
 		(property "LCSC" "C20628874"
-			(at 151.13 44.45 0)
+			(at 135.89 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10170,7 +10193,7 @@
 	)
 	(symbol
 		(lib_id "JLCImport:0603WAF4702T5E")
-		(at 144.78 49.53 90)
+		(at 129.54 49.53 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -10181,7 +10204,7 @@
 		(dnp no)
 		(uuid "33993440-6a77-4801-91ea-57b34aa92fee")
 		(property "Reference" "R194"
-			(at 142.24 48.2599 90)
+			(at 127 48.2599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10192,7 +10215,7 @@
 			)
 		)
 		(property "Value" "47k"
-			(at 142.24 50.7999 90)
+			(at 127 50.7999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10203,7 +10226,7 @@
 			)
 		)
 		(property "Footprint" "JLCImport:R0603"
-			(at 152.4 49.53 0)
+			(at 137.16 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10214,7 +10237,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_47KR-4702-1_C25819.html"
-			(at 154.94 49.53 0)
+			(at 139.7 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10225,7 +10248,7 @@
 			)
 		)
 		(property "Description" "-55℃~+155℃ 100mW 47kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount"
-			(at 144.78 49.53 0)
+			(at 129.54 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10236,7 +10259,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(厚声)"
-			(at 157.48 49.53 0)
+			(at 142.24 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10247,7 +10270,7 @@
 			)
 		)
 		(property "MPN" "0603WAF4702T5E"
-			(at 160.02 49.53 0)
+			(at 144.78 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10258,7 +10281,7 @@
 			)
 		)
 		(property "LCSC" "C25819"
-			(at 162.56 49.53 0)
+			(at 147.32 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10363,7 +10386,7 @@
 	)
 	(symbol
 		(lib_id "JLCImport:0603WAF1004T5E")
-		(at 100.33 39.37 90)
+		(at 85.09 39.37 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -10374,7 +10397,7 @@
 		(dnp no)
 		(uuid "35956905-ac1b-4180-a81d-fed90062ce90")
 		(property "Reference" "R199"
-			(at 97.79 38.0999 90)
+			(at 82.55 38.0999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10385,7 +10408,7 @@
 			)
 		)
 		(property "Value" "1M"
-			(at 97.79 40.6399 90)
+			(at 82.55 40.6399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10396,7 +10419,7 @@
 			)
 		)
 		(property "Footprint" "JLCImport:R0603"
-			(at 107.95 39.37 0)
+			(at 92.71 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10407,7 +10430,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_1MR-1004-1_C22935.html"
-			(at 110.49 39.37 0)
+			(at 95.25 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10418,7 +10441,7 @@
 			)
 		)
 		(property "Description" "-55℃~+155℃ 100mW 1MΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
-			(at 123.19 39.37 0)
+			(at 107.95 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10429,7 +10452,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(厚声)"
-			(at 113.03 39.37 0)
+			(at 97.79 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10440,7 +10463,7 @@
 			)
 		)
 		(property "MPN" "0603WAF1004T5E"
-			(at 115.57 39.37 0)
+			(at 100.33 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10451,7 +10474,7 @@
 			)
 		)
 		(property "LCSC" "C22935"
-			(at 118.11 39.37 0)
+			(at 102.87 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10782,7 +10805,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 105.41 54.61 0)
+		(at 90.17 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10792,7 +10815,7 @@
 		(dnp no)
 		(uuid "4ca06879-2609-4124-9bb2-29b4e11966c0")
 		(property "Reference" "#PWR07322"
-			(at 105.41 60.96 0)
+			(at 90.17 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10803,7 +10826,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 105.41 60.96 0)
+			(at 90.17 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10814,7 +10837,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 105.41 54.61 0)
+			(at 90.17 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10825,7 +10848,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 105.41 54.61 0)
+			(at 90.17 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10836,7 +10859,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 105.41 54.61 0)
+			(at 90.17 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11693,7 +11716,7 @@
 	)
 	(symbol
 		(lib_id "JLCImport:CC0603KRX7R9BB104")
-		(at 105.41 49.53 270)
+		(at 90.17 49.53 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11703,7 +11726,7 @@
 		(dnp no)
 		(uuid "71733db0-b627-43fe-8035-60ec79993f98")
 		(property "Reference" "C175"
-			(at 106.172 47.244 90)
+			(at 90.932 47.244 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11714,7 +11737,7 @@
 			)
 		)
 		(property "Value" "100nF/50V"
-			(at 106.172 51.816 90)
+			(at 90.932 51.816 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11725,28 +11748,6 @@
 			)
 		)
 		(property "Footprint" "JLCImport:C0603"
-			(at 97.79 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_100nF-104-10-50V_C14663.html"
-			(at 95.25 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT"
 			(at 82.55 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -11757,8 +11758,30 @@
 				)
 			)
 		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_100nF-104-10-50V_C14663.html"
+			(at 80.01 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT"
+			(at 67.31 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO(国巨)"
-			(at 92.71 49.53 0)
+			(at 77.47 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11769,7 +11792,7 @@
 			)
 		)
 		(property "MPN" "CC0603KRX7R9BB104"
-			(at 90.17 49.53 0)
+			(at 74.93 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11780,7 +11803,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 87.63 49.53 0)
+			(at 72.39 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12327,7 +12350,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 144.78 54.61 0)
+		(at 129.54 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12337,7 +12360,7 @@
 		(dnp no)
 		(uuid "800b484a-e68e-49d7-8d82-da426e655a39")
 		(property "Reference" "#PWR07307"
-			(at 144.78 60.96 0)
+			(at 129.54 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12348,7 +12371,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 144.78 60.96 0)
+			(at 129.54 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12359,7 +12382,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 144.78 54.61 0)
+			(at 129.54 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12370,7 +12393,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 144.78 54.61 0)
+			(at 129.54 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12381,7 +12404,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 144.78 54.61 0)
+			(at 129.54 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14492,7 +14515,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 151.13 54.61 0)
+		(at 135.89 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14502,7 +14525,7 @@
 		(dnp no)
 		(uuid "bd8e503a-b6a1-47f2-9287-2a626837a602")
 		(property "Reference" "#PWR07308"
-			(at 151.13 60.96 0)
+			(at 135.89 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14513,7 +14536,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 151.13 60.96 0)
+			(at 135.89 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14524,7 +14547,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 151.13 54.61 0)
+			(at 135.89 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14535,7 +14558,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.13 54.61 0)
+			(at 135.89 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14546,7 +14569,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 151.13 54.61 0)
+			(at 135.89 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14856,7 +14879,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 100.33 54.61 0)
+		(at 85.09 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14866,7 +14889,7 @@
 		(dnp no)
 		(uuid "cbfa7360-d900-4419-9a67-a8170069e70f")
 		(property "Reference" "#PWR07321"
-			(at 100.33 60.96 0)
+			(at 85.09 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14877,7 +14900,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 100.33 60.96 0)
+			(at 85.09 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14888,7 +14911,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 100.33 54.61 0)
+			(at 85.09 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14899,7 +14922,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 54.61 0)
+			(at 85.09 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14910,7 +14933,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 100.33 54.61 0)
+			(at 85.09 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15884,7 +15907,7 @@
 	)
 	(symbol
 		(lib_id "JLCImport:0603WAF1003T5E")
-		(at 144.78 39.37 90)
+		(at 129.54 39.37 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -15895,7 +15918,7 @@
 		(dnp no)
 		(uuid "ec678647-3254-47da-b357-cce5f8286719")
 		(property "Reference" "R175"
-			(at 142.24 38.354 90)
+			(at 127 38.354 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15906,7 +15929,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 142.24 40.64 90)
+			(at 127 40.64 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15917,7 +15940,7 @@
 			)
 		)
 		(property "Footprint" "JLCImport:R0603"
-			(at 152.4 39.37 0)
+			(at 137.16 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15928,7 +15951,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_100KR-1003-1_C25803.html"
-			(at 154.94 39.37 0)
+			(at 139.7 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15939,7 +15962,7 @@
 			)
 		)
 		(property "Description" "-55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount"
-			(at 144.78 39.37 0)
+			(at 129.54 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15950,7 +15973,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(厚声)"
-			(at 157.48 39.37 0)
+			(at 142.24 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15961,7 +15984,7 @@
 			)
 		)
 		(property "MPN" "0603WAF1003T5E"
-			(at 160.02 39.37 0)
+			(at 144.78 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15972,7 +15995,7 @@
 			)
 		)
 		(property "LCSC" "C25803"
-			(at 162.56 39.37 0)
+			(at 147.32 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

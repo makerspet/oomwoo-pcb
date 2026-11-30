@@ -45,3 +45,6 @@ fp-info-cache
 # Board outputs from tools/export.py are kept (BOM and placement CSVs included)
 !kicad/*/output/*.csv
 __pycache__/
+
+# Plain STEP board exports (made by hand, e.g. for Fusion 360); the versioned model is the .stpz in LFS
+kicad/*/output/*.step

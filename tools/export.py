@@ -9,7 +9,8 @@ Always (from the schematic):
 With --pcb (from the layout; only once the board is laid out):
     <project>-gerbers.zip     Gerbers + Excellon drill files
     <project>-cpl.csv         placement, JLCPCB column names (Designator, Mid X, Mid Y, Layer, Rotation)
-    <project>.step            3D model
+    <project>.stpz            3D model, compressed STEP (KiCad/FreeCAD open it; for Fusion 360 export a
+                              plain STEP by hand - it isn't versioned)
 Set KICAD_CLI if kicad-cli isn't on PATH or in the default Windows location.
 """
 import argparse
@@ -103,7 +104,7 @@ def gerbers(pcb, out):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--pcb', action='store_true', help='also export Gerbers, placement and STEP from the layout')
+    ap.add_argument('--pcb', action='store_true', help='also export Gerbers, placement and the 3D model (.stpz) from the layout')
     ap.add_argument('boards', nargs='*')
     a = ap.parse_args()
     boards = a.boards or sorted(p.name for p in ROOT.iterdir() if list(p.glob('*.kicad_pro')))
@@ -118,8 +119,8 @@ def main():
         if a.pcb:
             gerbers(pcb, out / (pro.stem + '-gerbers.zip'))
             cpl(pcb, out / (pro.stem + '-cpl.csv'))
-            run('pcb', 'export', 'step', '-o', out / (pro.stem + '.step'), '--subst-models', '--no-dnp', pcb)
-            made += ['gerbers', 'cpl', 'step']
+            run('pcb', 'export', 'stpz', '-o', out / (pro.stem + '.stpz'), '--subst-models', '--no-dnp', pcb)
+            made += ['gerbers', 'cpl', 'stpz']
         print('%s: %s' % (out.relative_to(ROOT.parent).as_posix(), ', '.join(made)))
         if missing:
             print('  no LCSC part number: %s' % ', '.join(missing))

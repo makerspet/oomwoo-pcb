@@ -57,7 +57,7 @@
 			(usegerberextensions no)
 			(usegerberattributes yes)
 			(usegerberadvancedattributes yes)
-			(creategerberjobfile yes)
+			(creategerberjobfile no)
 			(dashed_line_dash_ratio 12)
 			(dashed_line_gap_ratio 3)
 			(svgprecision 4)
@@ -82,9 +82,9 @@
 			(subtractmaskfromsilk no)
 			(outputformat 1)
 			(mirror no)
-			(drillshape 1)
+			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "")
+			(outputdirectory "output")
 		)
 	)
 	(property "SHEETTOTAL" "32")
@@ -6178,7 +6178,7 @@
 		(uuid "224924db-9d36-43a9-8fce-abe3594d4a86")
 		(at 108.725 135.211 180)
 		(property "Reference" "J9"
-			(at 0 -5.225 0)
+			(at -2.775 -2.789 0)
 			(layer "F.SilkS")
 			(uuid "d11a67e1-2c06-4c56-ae8d-6ed53964a435")
 			(effects
@@ -102901,6 +102901,12 @@
 		)
 	)
 	(group ""
+		(uuid "16c9ab6a-45aa-4342-8b1a-75c0ffd63cb5")
+		(members "224924db-9d36-43a9-8fce-abe3594d4a86" "270cba62-51f4-4235-b817-1a18e1315ef5"
+			"f0daed32-c943-43ba-b563-409e5f65c708"
+		)
+	)
+	(group ""
 		(uuid "19633166-9378-4c33-9a68-83be9d23ccee")
 		(members "00ebd436-35ca-440d-a19b-2e644ac7d428" "06d3c719-cfdc-45e3-bf3e-cf62e444677f"
 			"37f5cfcd-b5bd-44a3-8f62-c3037d2413df" "45ba1acb-bfd3-4e7f-a9b4-5e36785219a0"
@@ -102999,12 +103005,6 @@
 			"8d1008b0-67da-41e2-aa9f-b1959bb62ba4" "b5773743-eabc-4bf6-b76e-88c434340a8e"
 			"c56bbe77-1fbc-4716-9cb7-5656116f75bf" "cba82ed7-380a-4bb5-9826-00b8aa83d0bf"
 			"cc41f9d6-d7a1-4192-a729-813de27092b1" "d61f6508-257d-4022-95bd-b2673feb8c1b"
-		)
-	)
-	(group ""
-		(uuid "b630e8e6-a20e-4b16-a772-e7c6e24e22d7")
-		(members "224924db-9d36-43a9-8fce-abe3594d4a86" "270cba62-51f4-4235-b817-1a18e1315ef5"
-			"f0daed32-c943-43ba-b563-409e5f65c708"
 		)
 	)
 	(group ""

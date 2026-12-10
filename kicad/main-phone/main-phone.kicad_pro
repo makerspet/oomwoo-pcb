@@ -747,7 +747,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "output",
       "specctra_dsn": "",
       "vrml": ""
     },
@@ -759,7 +759,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "Manufacturing Files\\BOM\\Main.csv",
+    "bom_export_filename": "output\\main-phone-bom.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -770,13 +770,349 @@
       "ref_range_delimiter": "",
       "string_delimiter": "\""
     },
-    "bom_presets": [],
+    "bom_presets": [
+      {
+        "exclude_dnp": true,
+        "fields_ordered": [
+          {
+            "group_by": false,
+            "label": "Designator",
+            "name": "Reference",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Qty",
+            "name": "${QUANTITY}",
+            "show": false
+          },
+          {
+            "group_by": true,
+            "label": "Comment",
+            "name": "Value",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "DNP",
+            "name": "${DNP}",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Exclude from BOM",
+            "name": "${EXCLUDE_FROM_BOM}",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Exclude from Board",
+            "name": "${EXCLUDE_FROM_BOARD}",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Footprint",
+            "name": "Footprint",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Datasheet",
+            "name": "Datasheet",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "CLASSNAME",
+            "name": "CLASSNAME",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "CREATED BY",
+            "name": "CREATED BY",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "FILENAME",
+            "name": "FILENAME",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "IC",
+            "name": "IC",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "MANUFACTURER PN",
+            "name": "MANUFACTURER PN",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "PART TYPE",
+            "name": "PART TYPE",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "PCB FOOTPRINT",
+            "name": "PCB FOOTPRINT",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "PRIORITY",
+            "name": "PRIORITY",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "RK PN",
+            "name": "RK PN",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Description",
+            "name": "Description",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "#",
+            "name": "${ITEM_NUMBER}",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "MP",
+            "name": "MP",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Note",
+            "name": "Note",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Package",
+            "name": "Package",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "PACKAGING",
+            "name": "PACKAGING",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Part Description",
+            "name": "Part Description",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Field6",
+            "name": "Field6",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Field7",
+            "name": "Field7",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "PART-NUMBER",
+            "name": "PART-NUMBER",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "PARTREV",
+            "name": "PARTREV",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Check_prices",
+            "name": "Check_prices",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "PIN-LENGTH",
+            "name": "PIN-LENGTH",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "PINS",
+            "name": "PINS",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Price",
+            "name": "Price",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Height",
+            "name": "Height",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "STANDARD",
+            "name": "STANDARD",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Status",
+            "name": "Status",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "IR",
+            "name": "IR",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "LCSC Part Number",
+            "name": "LCSC",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "TYPE",
+            "name": "TYPE",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "MOUNT",
+            "name": "MOUNT",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "APPLICATION",
+            "name": "APPLICATION",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Availability",
+            "name": "Availability",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Category",
+            "name": "Category",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Comment",
+            "name": "Comment",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "DATASHEET-URL",
+            "name": "DATASHEET-URL",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Description_1",
+            "name": "Description_1",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Family",
+            "name": "Family",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Field4",
+            "name": "Field4",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Field5",
+            "name": "Field5",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Field8",
+            "name": "Field8",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "MANUFACTURER",
+            "name": "Manufacturer",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Manufacturer Part",
+            "name": "Manufacturer Part",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Manufacturer_Part_Number",
+            "name": "Manufacturer_Part_Number",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Manufacturing Part Number",
+            "name": "Manufacturing Part Number",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "MF",
+            "name": "MF",
+            "show": false
+          }
+        ],
+        "filter_string": "",
+        "group_symbols": true,
+        "include_excluded_from_bom": false,
+        "name": "LCSC",
+        "sort_asc": false,
+        "sort_field": "Reference"
+      }
+    ],
     "bom_settings": {
-      "exclude_dnp": false,
+      "exclude_dnp": true,
       "fields_ordered": [
         {
           "group_by": false,
-          "label": "Reference",
+          "label": "Designator",
           "name": "Reference",
           "show": true
         },
@@ -784,11 +1120,11 @@
           "group_by": false,
           "label": "Qty",
           "name": "${QUANTITY}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
-          "label": "Value",
+          "label": "Comment",
           "name": "Value",
           "show": true
         },
@@ -824,234 +1160,6 @@
         },
         {
           "group_by": false,
-          "label": "C_VOLTAGE",
-          "name": "C_VOLTAGE",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "CLASSNAME",
-          "name": "CLASSNAME",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "CREATED BY",
-          "name": "CREATED BY",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "DC RESISTOR",
-          "name": "DC RESISTOR",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "DIELECTRIC",
-          "name": "DIELECTRIC",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "FILENAME",
-          "name": "FILENAME",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "IC",
-          "name": "IC",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "ID",
-          "name": "ID",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "ID_MAX",
-          "name": "ID_MAX",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "IRMS",
-          "name": "IRMS",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "ISAT",
-          "name": "ISAT",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "MANUFACTURER PART NUMBER",
-          "name": "MANUFACTURER PART NUMBER",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "MANUFACTURER PN",
-          "name": "MANUFACTURER PN",
-          "show": true
-        },
-        {
-          "group_by": false,
-          "label": "MANUFACTURINGPARTNUMBER",
-          "name": "MANUFACTURINGPARTNUMBER",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "NUMBER",
-          "name": "NUMBER",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "OPTION",
-          "name": "OPTION",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "OPTIONAL",
-          "name": "OPTIONAL",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "PART REFERENCE",
-          "name": "PART REFERENCE",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "PART TYPE",
-          "name": "PART TYPE",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "PC",
-          "name": "PC",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "PCB FOOTPRINT",
-          "name": "PCB FOOTPRINT",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "PD",
-          "name": "PD",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "PRIORITY",
-          "name": "PRIORITY",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "RESONACE FREQUENCY",
-          "name": "RESONACE FREQUENCY",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "RK PN",
-          "name": "RK PN",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "SPLIT_INST",
-          "name": "SPLIT_INST",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "SUPPLIER",
-          "name": "SUPPLIER",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "SUPPLIERPARTNUMBER",
-          "name": "SUPPLIERPARTNUMBER",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "SWAP_INFO",
-          "name": "SWAP_INFO",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "TOLERANCE",
-          "name": "TOLERANCE",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "VCEO",
-          "name": "VCEO",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "VDS",
-          "name": "VDS",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "VGS",
-          "name": "VGS",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "VGSTH",
-          "name": "VGSTH",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "VOLTAGE",
-          "name": "VOLTAGE",
-          "show": true
-        },
-        {
-          "group_by": false,
-          "label": "VOLTAGERATE",
-          "name": "VOLTAGERATE",
-          "show": true
-        },
-        {
-          "group_by": false,
-          "label": "WATTAGE",
-          "name": "WATTAGE",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "ALTIUM_VALUE",
-          "name": "ALTIUM_VALUE",
-          "show": false
-        },
-        {
-          "group_by": false,
           "label": "Description",
           "name": "Description",
           "show": false
@@ -1064,285 +1172,9 @@
         },
         {
           "group_by": false,
-          "label": "MP",
-          "name": "MP",
-          "show": true
-        },
-        {
-          "group_by": false,
-          "label": "MPN",
-          "name": "MPN",
-          "show": true
-        },
-        {
-          "group_by": false,
-          "label": "Note",
-          "name": "Note",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "OUTER-DIAMETER",
-          "name": "OUTER-DIAMETER",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Package",
-          "name": "Package",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "PACKAGING",
-          "name": "PACKAGING",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Part Description",
-          "name": "Part Description",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Field6",
-          "name": "Field6",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Field7",
-          "name": "Field7",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "PART-NUMBER",
-          "name": "PART-NUMBER",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "PARTREV",
-          "name": "PARTREV",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Check_prices",
-          "name": "Check_prices",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "PIN-LENGTH",
-          "name": "PIN-LENGTH",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "PINS",
-          "name": "PINS",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Price",
-          "name": "Price",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Height",
-          "name": "Height",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "INNER-THREAD-LENGTH",
-          "name": "INNER-THREAD-LENGTH",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "SnapEDA_Link",
-          "name": "SnapEDA_Link",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "SNAPEDA_PN",
-          "name": "SNAPEDA_PN",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "STANDARD",
-          "name": "STANDARD",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Status",
-          "name": "Status",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "IR",
-          "name": "IR",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "LCSC",
+          "label": "LCSC Part Number",
           "name": "LCSC",
           "show": true
-        },
-        {
-          "group_by": false,
-          "label": "THREAD",
-          "name": "THREAD",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "TYPE",
-          "name": "TYPE",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "MAXIMUM_PACKAGE_HEIGHT",
-          "name": "MAXIMUM_PACKAGE_HEIGHT",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "WORKING-VOLTAGE",
-          "name": "WORKING-VOLTAGE",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "MOUNT",
-          "name": "MOUNT",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Mouser Part Number",
-          "name": "Mouser Part Number",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Mouser Price/Stock",
-          "name": "Mouser Price/Stock",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "APPLICATION",
-          "name": "APPLICATION",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Arrow Part Number",
-          "name": "Arrow Part Number",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Availability",
-          "name": "Availability",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Category",
-          "name": "Category",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Comment",
-          "name": "Comment",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Arrow Price/Stock",
-          "name": "Arrow Price/Stock",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "DATASHEET-URL",
-          "name": "DATASHEET-URL",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Description_1",
-          "name": "Description_1",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Digi-Key_PN",
-          "name": "Digi-Key_PN",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "DigiKey_Part_Number",
-          "name": "DigiKey_Part_Number",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Family",
-          "name": "Family",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Field4",
-          "name": "Field4",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Field5",
-          "name": "Field5",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Field8",
-          "name": "Field8",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "GERDER",
-          "name": "GERDER",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "INNER-DIAMETER",
-          "name": "INNER-DIAMETER",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "INTERFACE-TYPE",
-          "name": "INTERFACE-TYPE",
-          "show": false
         },
         {
           "group_by": false,
@@ -1354,50 +1186,14 @@
           "group_by": false,
           "label": "Manufacturer Part",
           "name": "Manufacturer Part",
-          "show": true
-        },
-        {
-          "group_by": false,
-          "label": "DK_Datasheet_Link",
-          "name": "DK_Datasheet_Link",
           "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Manufacturer_Name",
-          "name": "Manufacturer_Name",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Manufacturer_Part_Number",
-          "name": "Manufacturer_Part_Number",
-          "show": true
-        },
-        {
-          "group_by": false,
-          "label": "Manufacturing Part Number",
-          "name": "Manufacturing Part Number",
-          "show": true
-        },
-        {
-          "group_by": false,
-          "label": "DK_Detail_Page",
-          "name": "DK_Detail_Page",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "MF",
-          "name": "MF",
-          "show": true
         }
       ],
       "filter_string": "",
       "group_symbols": true,
-      "include_excluded_from_bom": true,
+      "include_excluded_from_bom": false,
       "name": "",
-      "sort_asc": true,
+      "sort_asc": false,
       "sort_field": "Reference"
     },
     "bus_aliases": {},

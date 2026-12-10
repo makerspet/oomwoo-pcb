@@ -48,3 +48,7 @@ __pycache__/
 
 # Plain STEP board exports (made by hand, e.g. for Fusion 360); the versioned model is the .stpz in LFS
 kicad/*/output/*.step
+
+# Private per-board files (quotes, orders, unrouted manufacturing outputs): never published
+kicad/*/private/
+kicad/*/output/private/

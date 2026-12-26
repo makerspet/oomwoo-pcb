@@ -17,7 +17,7 @@ Both parts look out of the board face, so the board mounts upright in the side o
 
 ## Connector J3001
 
-ZX-SH1.0-7PWT (C7430449): JST SH compatible, 1.0 mm pitch, SMD, right angle. The main board's SIDE-R1 uses the same part.
+ZX-SH1.0-7PWT (C7430449): JST SH compatible, 1.0 mm pitch, SMD, right angle. The main board's SIDE-R1 used the same part until 2026-12-25; it is now the vertical ZX-SH1.0-7PLT (C7430456), same cable.
 
 | Pin | Signal | Main board |
 | --- | --- | --- |
